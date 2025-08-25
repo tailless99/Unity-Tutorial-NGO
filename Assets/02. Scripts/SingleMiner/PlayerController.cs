@@ -29,7 +29,7 @@ public class PlayerController : MonoBehaviour {
             SetAnimObject(1);
             int dirX = moveInput.x < 0 ? 1 : -1;
             transform.localScale = new Vector3(dirX, 1, 1);
-            transform.position += moveInput * 2f * Time.deltaTime;
+            transform.position += moveInput * moveSpeed * Time.deltaTime;
         }
     }
 
